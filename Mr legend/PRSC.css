@@ -1,0 +1,6 @@
+table, th, td{
+    border-style: groove;
+    border: 20px 3px ;
+    box-sizing: border-box;
+    box-shadow: rgba(225, 12,  0.1);
+}

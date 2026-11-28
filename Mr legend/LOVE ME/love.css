@@ -1,0 +1,222 @@
+body{
+    display: block;
+     justify-content: center; 
+    height: 100vh;
+    margin: 0px;
+    background-color: white;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: green;
+    
+}
+.container{
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header{
+    background: #2c3e50;
+    color: #fff;
+    padding: 1rem 0;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+nav ul li a {
+    color: #fff;
+    padding: 0 15px;
+    font-weight: bold;
+}
+
+ul{
+    cursor: wait;
+}
+
+.hero{
+    background: #3498db;
+    color: green;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.hero h1{
+font-size: 3rem;
+margin-bottom: 10px;
+}
+
+.cta{
+    display: inline-block;
+    background: whitesmoke;
+    color: black;
+    padding: 12px 24px;
+    border: 0px;
+    border-radius: 50px;
+    cursor: wait;
+    font-size: 1.1rem;
+    margin-top: 20px;
+    box-shadow:  0 4px 10px rgba(0, 255, 0, 3333);
+}
+
+.cta:hover{
+    background:  rgb(0, 255, 0);
+    opacity: 0.4;
+}
+
+.features{
+    display: flex;
+    gap: 20px;
+    padding: 50px 0;
+}
+
+.card{
+    flex: 1;
+    background-color: black;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgb(236, 118, 0);
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    padding: 30px;
+    background: #2c3e50;
+    color: white;
+    margin-top: 40px;
+}
+
+.logo{
+    color: crimson;
+}
+
+ /* FORM FORM FORM FORM FORM FORM FORM */
+
+ body{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0px;
+    font-family: sans-serif;
+    background-color: blueviolet;
+}
+
+ .modal{
+  display: inline-block; 
+  position: relative; /*Stay in place */
+  z-index: 1; /*Sit on top */
+  left: 0;
+  top: 0; 
+  width: 20%; /* Full width */
+  height: 20%; /* Full height */
+  overflow: auto; /*Enable scroll if needed */
+  background-color:greenyellow; /* Fallback color */
+  background-color: antiquewhite; /* Black w/ opacity */
+  padding-top: 60px;
+  justify-content: center;
+  align-items: center;
+} 
+
+.modal-content {
+  display: inline-block;  
+  background-color: antiquewhite;
+  margin: 5px auto; /* 15% from the top and centered */
+  width: 100%; /* Could be more or less, depending on screen size */
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+}
+
+/* .close {
+ Position it in the top right corner outside of the modal 
+  position: absolute;
+  left: 9px;
+  top: 0;
+  background-color: grey;
+  color: antiquewhite;
+  font-size: 100px;
+  font-weight: bold;
+}*/
+
+.animate {
+  -webkit-animation: animatezoom 0.5s;
+  animation: animatezoom 0.5s
+}
+
+@-webkit-keyframes animatezoom {
+  from {-webkit-transform: scale(0)}
+  to {-webkit-transform: scale(1)}
+}
+
+@keyframes animatezoom {
+  from {transform: scale(0)}
+  to {transform: scale(1)}
+}
+
+.divcontainer,divcon{
+    background-color: #f1f1f1;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(21, 113, 252, 0.3);
+}
+
+label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 30px;
+}
+
+button{
+  background: grey;
+  border: 0px;
+  border-radius: 50px;
+}
+
+button:hover{
+background-color: rgb(255, 197, 197);
+border: solid 1px black;
+border-radius: 50px;
+}
+
+.modal{
+  height: 100%;
+  background-color: antiquewhite;
+}
+
+#login{
+  background-color: pink;
+}
+#login:hover{
+  background-color: grey;
+  transition: 0.27s;
+}
+
+.container{
+  display: block;
+  justify-content: center;
+} 
+
+
+
+

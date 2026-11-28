@@ -1,0 +1,19 @@
+input{
+    border: solid silver;
+}
+body{
+    background-color: pink;
+}
+p{
+    color: #000;
+}
+button{
+ background-color:  grey; 
+ border-radius: 3000px;
+}
+button:hover{
+    background-color:  pink;
+}
+span{
+    background-color: silver;
+}

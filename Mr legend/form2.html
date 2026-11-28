@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="form2.css">
+</head>
+<body>
+
+<button onclick="document.getElementById('id01').style.display='block'"class="logi"><h1><b>OPEN THE LOGIN FORM</b></h1> </button>
+
+ <!-- The Modal  -->
+   <div id="id01" class="modal">
+  <span onclick="document.getElementById('id01').style.display='none' "class="close" title="Close Modal">&times;</span> 
+
+  <!-- Modal Content -->
+    <form class="modal-content animate" action="/action_page.php">
+    <div class="imgcontainer">
+     <img src="../2020-09/Naruto.jpg" alt="IMAGE" class="avatar"> 
+    </div> 
+
+    <div class="containerdiv">
+<label for="uname">Username</label>
+<input type="text" placeholder="Enter Username" name="usname" id="uname" required>
+
+<label for="lname">Lastname</label>
+<input type="text" placeholder="Enter Lastname" name="lsname" id="lname" required>
+
+<label for="pwd">Password</label>
+<input type="password" placeholder="Enter Password" name="pswd" id="pwd" required><br><br>
+
+<input type="submit" value="Login" id="login">
+
+<label for="remember"> Remember me</label>
+<input type="checkbox" checked="checked" name="remember" id="remember">
+    
+    </div>
+
+    <div class="bcontainer" style="background-color:#f1f1f1">
+      <!-- <button type="button" onclick="document.getElementById('id01').style.display='none'" class="cancelbtn"><b>CANCEL</b></button> -->
+      <span class="psw"><a href="">Forgot password?</a></span>
+
+      <input type="reset" value="reset form" id="login">
+    </div>
+  </form> 
+</div>
+
+
+ <script src="form2.js"></script>
+
+</body>
+</html>
+
+      
+
+
+
+
+
+      

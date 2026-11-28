@@ -1,0 +1,130 @@
+ body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0px;
+    font-family: sans-serif;
+    background-color: grey;
+}
+ /* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /*Stay in place */
+  z-index: 1; /*Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color:greenyellow; /* Fallback color */
+  background-color: antiquewhite; /* Black w/ opacity */
+  padding-top: 60px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Modal Content/Box */
+.modal-content {
+  background-color: antiquewhite;
+  margin: 5px auto; /* 15% from the top and centered */
+  border: 50px solid white;
+  width: 20%; /* Could be more or less, depending on screen size */
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+}
+
+/* The Close Button */
+.close {
+/* Position it in the top right corner outside of the modal */
+  position: absolute;
+  left: 9px;
+  top: 0;
+  background-color: grey;
+  color: antiquewhite;
+  font-size: 100px;
+  font-weight: bold;
+}
+
+/* Close button on hover */
+.close:hover{
+ opacity: 1;
+ shape-rendering: geometricPrecision;
+}
+.close:focus {
+  color: black;
+  cursor: wait;
+}
+
+/* Add Zoom Animation */
+.animate {
+  -webkit-animation: animatezoom 0.5s;
+  animation: animatezoom 0.5s
+}
+
+@-webkit-keyframes animatezoom {
+  from {-webkit-transform: scale(0)}
+  to {-webkit-transform: scale(1)}
+}
+
+@keyframes animatezoom {
+  from {transform: scale(0)}
+  to {transform: scale(1)}
+} 
+
+.container,bcontainer{
+    background-color: #f1f1f1;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(21, 113, 252, 0.3);
+}
+
+label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 30px;
+}
+
+button:hover{
+background-color: rgb(255, 197, 197);
+border: solid 1px black;
+border-radius: 50px;
+}
+button{
+  background: grey;
+  border: 0px;
+  border-radius: 50px;
+}
+.modal{
+  height: 100%;
+  background-color: antiquewhite;
+}
+.logi{
+  background-color: antiquewhite;
+  border: solid 1px black;
+}
+.logi:hover{
+  border: solid 1px black;
+}
+.containe{
+  display: flex;
+  justify-content: center;
+} 
+#login{
+  background-color: pink;
+}
+#login:hover{
+  background-color: grey;
+  transition: 0.27s;
+}

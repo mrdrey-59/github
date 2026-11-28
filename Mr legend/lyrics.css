@@ -1,0 +1,31 @@
+h2,h1{
+    text-align: center;
+    background-color: rgb(255,215,0);
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+b{
+    text-align: center;
+}
+p{
+    text-align: center;
+    background-color: red ;
+    font-style: oblique;
+    font-display: swap;
+}
+body{
+    background-color:blue ;
+}
+td,th,tr{
+    text-align: center;
+    background-color: #ff0000;
+    font-style: oblique;
+}
+table{
+    padding: 30px;
+    border-width: 50px;
+}
+th{
+    color: rgb(255, 215, 0l);
+}
+

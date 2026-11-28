@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="love.css">
+</head>
+<body>
+         <header>
+        <nav class="navcontainer">
+            <div class="logo"><h1><b>MYCORE</b></h1></div>
+            <ul>
+                <li><a href="#" style="color: green;">Home</a></li>
+                <li><a href="#" style="color: green;">Features</a></li>
+                <li><a href="#" style="color: green;">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+        
+       <section class="hero">
+         <div class="container">
+            <h1>Building the web...</h1>
+            <p><h1>HTML provides the structure,CSS provides the soul... Java script?</h1></p>
+             <!-- <button class="cta">Get started</button> 
+         </div>  -->
+         
+
+    <button onclick="document.getElementById('id01').style.display='block'"class="open modal"><h3><b>OPEN THE LOGIN FORM</b></h3></button>
+     <!-- THE MODAL -->
+    <div id="id01" class="modal">
+        <span onclick="document.getElementById('id01').style.display='none' "class="close modal" title="close modal">&times;</span>
+
+        <form class="modal-content animate" action="/action_page.php">
+        
+    <div class="divcontainer">
+<label for="uname">Username</label>
+<input type="text" placeholder="Enter Username" name="usname" id="uname" required>
+
+<label for="lname">Lastname</label>
+<input type="text" placeholder="Enter Lastname" name="lsname" id="lname" required>
+
+<label for="pwd">Password</label>
+<input type="password" placeholder="Enter Password" name="pswd" id="pwd" required><br><br>
+
+<input type="submit" value="Login" id="login">
+
+<label for="remember"> Remember me</label>
+<input type="checkbox" checked="checked" name="remember" id="remember">
+    
+     </div>
+
+    <!-- <div class="divcon" style="background-color:#f1f1f1"> -->
+      <button type="button" onclick="document.getElementById('id01').style.display='none'" class="cancelbutton"><b>CANCEL</b></button>
+      <span class="psw"><a href="">Forgot password?</a></span>
+
+      <input type="reset" value="reset form" id="login">
+    </div>
+  </form>
+</div> 
+       </section>
+
+       
+
+       <section class="features">
+        <div class="card">
+            <h3><b>Structure</b></h3>
+            <p>Using semantic tags like section, nav, forms, tables, div and footer.</p>
+        </div>
+        <div class="card">
+            <h3><b>Style</b></h3>
+            <p>Flexbox and grid make layout effortless.</p>
+        </div>
+        <div class="card">
+            <h3><b>Responsive</b></h3>
+            <p>Designing for screens of all sizes using boostrap.</p>
+        </div>
+       </section>
+          <footer>
+            <p>&copy; 2026 Digital Skeleton. Built for the future</p>
+          </footer>
+
+
+
+
+    <!-- <button onclick="document.getElementById('id01').style.display='block'"class="open modal"><h1><b>OPEN THE LOGIN FORM</b></h1> </button>
+
+    <div id="id01" class="modal">
+        <span onclick="document.getElementById('id01').style.display='none' "class="close modal" title="close modal">&times;</span>
+
+        <form class="modal-content-animate" action="/action_page.php"></form>
+        
+    <div class="divcontainer">
+<label for="uname">Username</label>
+<input type="text" placeholder="Enter Username" name="usname" id="uname" required>
+
+<label for="lname">Lastname</label>
+<input type="text" placeholder="Enter Lastname" name="lsname" id="lname" required>
+
+<label for="pwd">Password</label>
+<input type="password" placeholder="Enter Password" name="pswd" id="pwd" required><br><br>
+
+<input type="submit" value="Login" id="login">
+
+<label for="remember"> Remember me</label>
+<input type="checkbox" checked="checked" name="remember" id="remember">
+    
+    </div>
+
+    <div class="divcon" style="background-color:#f1f1f1">
+      <button type="button" onclick="document.getElementById('id01').style.display='none'" class="cancelbutton"><b>CANCEL</b></button>
+      <span class="psw"><a href="">Forgot password?</a></span>
+
+      <input type="reset" value="reset form" id="login">
+    </div>
+  </form>
+</div> 
+     -->
+</body>
+<script src="love.js"></script>
+</html>

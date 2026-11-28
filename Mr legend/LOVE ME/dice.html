@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <div>
+
+    <h1>Dice game</h1>
+    
+    <p>You: {{ dice1 }} | Computer: {{dice2 }}</p>
+    {% if dice1 > dice2 %}
+       <h2>You win!</h2>
+    {% elif dice1 < dice2 %}
+        <h2>Computer wins!</h2>
+    {% else %}
+       <h2>Draw!</h2> 
+    {% endif %}
+       
+       
+     <button onclick="location.reload()">Roll Again</button>
+
+     </div>
+
+      <script src="dice.js"></script> 
+     <script>
+        console.log("{{ data}}")
+     </script> 
+</body>
+</html>

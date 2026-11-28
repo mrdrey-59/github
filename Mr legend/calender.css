@@ -1,0 +1,41 @@
+.calender-container{
+    width: 350px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 4.8);
+    overflow: hidden;
+}
+.calender-header{
+    background: #6c5ce7;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.calender{
+    width: 100%;
+    border-collapse: collapse;
+}
+.calender th, .calender td{
+    text-align: center;
+}
+.calender th{
+    background: #f8f9fa;
+    font-size: 14px;
+}
+.calender th:hover{
+    background-color: #f0f0f0;
+    cursor: pointer;
+}
+.today{
+    background: #6c5ce7;
+    color: white;
+    border-radius: 50%;
+}
+.prev-month{
+    color: #a19191;
+}
+h2{
+    width: 100%;
+    background: #c23a3a;
+    border-radius: 270px;
+}

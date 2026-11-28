@@ -1,0 +1,52 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: whitesmoke;
+    color: #111;
+    line-height: 1.6;
+    background-color: gree
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    width: 100%;
+    padding: 25px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f5f4ef;
+}
+
+.hero h1 span {
+    display: block;
+    color: #777;
+}
+
+.html-description {
+    max-width: 520px;
+    margin: 35px 0;
+    color: blueviolet;
+    font-size: 17px;
+}
+
+.html-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}

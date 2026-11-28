@@ -1,0 +1,93 @@
+/* .grid-container{
+   background-color: lightseagreen;
+   padding: 30px;
+   display: grid;
+   grid-template-columns: repeat(4,100px);
+   gap: 10px;
+   grid-template-rows: repeat(6,50px);
+   justify-content: center;
+  
+
+}
+.grid-item{
+  width: 100px;
+  background-color: lightseagreen;
+  text-align: center;
+  border-radius: 100%;
+  font-size: 30px;
+  
+}
+
+button{
+ width: 100%;
+ height: 100%;
+ cursor: pointer;
+ border-radius: 100%;
+ border: 3.04px solid black;
+
+}
+ button:hover{
+background-color: crimson;
+border: 2px solid lightseagreen;
+
+} 
+
+
+table,th,td{
+  border: 1px solid blue;
+}
+td{
+  text-align: center;
+}
+table{
+  width: 100%;
+}
+tr{
+  height: 200px;
+}   
+   th,td{
+    padding: 15px;
+   }
+
+.span1{
+  background-color: red;
+  color: hsl(84, 100%, 59%);
+  font-size: 90px;  
+}
+.span2{
+  background-color: green;
+  color: red;
+  font-size: 60px;
+}
+.span3{
+  background-color: yellow;
+  color: orangered;
+  font-size: 30px;
+}
+#lol{
+  background-color: blue;
+  font-size: px;
+}
+#bel{
+  background-color: yellowgreen;
+  font-size: 47.55555555px;
+}
+#omg{
+  background-color: pink;
+  font-size: 33.7878365px;
+}*/
+h1{
+  border: 5px solid crimson;
+  margin: 40px 33px 0 50px;
+  border-radius: 110px;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  padding-left: 25px;
+  padding-right: 50px;
+}
+h2{
+  border: 8px solid palevioletred;
+  margin-top: 100px;
+  border-radius: 20px;
+  
+}
